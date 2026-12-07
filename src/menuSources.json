@@ -1,18 +1,18 @@
 {
   "range": [
-    "2026-11-30",
-    "2026-12-04"
+    "2026-12-07",
+    "2026-12-11"
   ],
   "sources": [
     {
       "restaurant": "huangshan-1f",
-      "filename": "黄山大厦  1楼菜单 11.30-12.4.xls",
-      "sha256": "ce41df4d2606ab96c36fd5d6e76b26c8a7406b2c1e17a5a0a7abde3dac11b297"
+      "filename": "黄山大厦餐厅  1楼周菜单12.7-12.11.xls",
+      "sha256": "dfc8c8894509574ed61d9b8d2e0b68a8aed4ebb7fe7dd4590b8faad421fec333"
     },
     {
       "restaurant": "shuwang",
-      "filename": "蜀王餐厅一周菜单11.30-12.4.xlsx",
-      "sha256": "9927ee9accc712992fe297fee7b7d6a690a4049ae6e56db54d1eb74b8d19b96c"
+      "filename": "蜀王餐厅一周菜单12.7-12.11.xlsx",
+      "sha256": "13bd688a0671a00cf3e1720a24fc3ae9e3d50565823dd4034d0ce90d77ee8518"
     }
   ]
 }
